@@ -37,14 +37,10 @@
 
 ### Tech stack
 
-**Languages and backend**<br/>
-<img src="https://skillicons.dev/icons?i=python,cpp,postgres,fastapi,flask,react&theme=dark" alt="Python, C++, PostgreSQL, FastAPI, Flask, React"/>
-
-**Cloud and DevOps**<br/>
-<img src="https://skillicons.dev/icons?i=azure,aws,kubernetes,docker,terraform,githubactions,git&theme=dark" alt="Azure, AWS, Kubernetes, Docker, Terraform, GitHub Actions, Git"/>
-
-**Machine learning**<br/>
-<img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow&theme=dark" alt="scikit-learn, PyTorch, TensorFlow"/>
+- **Languages and backend:** Python, C++, SQL, FastAPI, Flask, REST APIs, PostgreSQL, SQLAlchemy, React
+- **Cloud:** Azure (AKS, Application Gateway, Storage), AWS (EC2, S3, Lambda, SQS, DynamoDB)
+- **DevOps:** Kubernetes, Docker, Helm, Istio, Terraform, Bicep, GitHub Actions, Azure DevOps, Git
+- **Machine learning:** scikit-learn, PyTorch, TensorFlow, LightGBM, pandas, NumPy
 
 ### Certifications
 
